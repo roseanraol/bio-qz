@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Test your biology knowledge with this interactive quiz!">
+    <meta name="keywords" content="biology, quiz, interactive, science, education">
+    <meta name="author" content="Roshan Rawal">
+    <link rel="icon" href="bio.png" type="image">
+    <link rel="apple-touch-icon" href="bio (1).png">
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#4CAF50">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <title>Interactive Biology Quiz 🧬</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🧬 Biology Quiz Adventure 🌱</h1>
+            <p>Test your knowledge of cells, plants, and animals!</p>
+        </div>
+
+        <div class="progress-container">
+            <div class="plant-progress" id="plantProgress">🌱</div>
+            <div class="progress-bar">
+                <div class="progress-fill" id="progressFill"></div>
+            </div>
+            <div id="scoreDisplay">Score: 0/0</div>
+        </div>
+
+        <div class="difficulty-selector" id="difficultySelector">
+            <h2>🎯 Choose Your Challenge Level</h2>
+            <p>Select the difficulty that matches your biology knowledge!</p>
+            <div class="difficulty-buttons">
+                <button class="difficulty-btn easy" onclick="startQuiz('easy')">
+                    🌱 Easy<br><small>Basic concepts</small>
+                </button>
+                <button class="difficulty-btn medium" onclick="startQuiz('medium')">
+                    🌿 Medium<br><small>Intermediate topics</small>
+                </button>
+                <button class="difficulty-btn hard" onclick="startQuiz('hard')">
+                    🌳 Hard<br><small>Advanced biology</small>
+                </button>
+            </div>
+        </div>
+
+        <div class="quiz-container" id="quizContainer">
+            <div class="question-header">
+                <div class="question-emoji" id="questionEmoji">🦠</div>
+                <div class="question-text" id="questionText"></div>
+            </div>
+            <div class="answers" id="answersContainer"></div>
+            <button class="next-btn" id="nextBtn" onclick="nextQuestion()">Next Question 🌿</button>
+        </div>
+
+        <div class="completion-screen" id="completionScreen">
+            <h1>🎉 Congratulations! 🎉</h1>
+            <div class="plant-progress" style="font-size: 4rem;">🌳</div>
+            <div class="badge">
+                🔬 Junior Biologist Badge 🧪<br>
+                <div style="font-size: 2rem; margin-top: 10px;">🧬 🔬 🧫 🌱</div>
+            </div>
+            <p id="finalScore" style="font-size: 1.3rem; margin: 20px 0;"></p>
+            <p style="font-size: 1.1rem; color: #4b5563;">You've mastered the basics of biology! Keep exploring the amazing world of life sciences! 🌿</p>
+            <button class="restart-btn" onclick="restartQuiz()">Take Quiz Again 🔄</button>
+        </div>
+    </div>
+
+    
+<script src="script.js"></script>
+<script>
+
+        // Initialize floating cells animation
+        createFloatingCells();
+   
+(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'969fe04810312969',t:'MTc1NDMyOTYwNi4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();
+</script>
+   
+</body>
+</html>
